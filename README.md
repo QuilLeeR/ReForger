@@ -1,5 +1,7 @@
 # ReForger
 
+![ReForger Studio](https://i.imgur.com/XdShaod.png)
+
 ReForger is a WinUI 3 / .NET 8 desktop tool for creating, editing, installing, and reverting mods for
 **Assassin's Creed Shadows**. It focuses on the game's Anvil Pipeline v42 `.forge` containers and uses
 ReForger's own compact binary mod package format, RFGB (`.rfgb`).
@@ -15,7 +17,19 @@ The app is under active development. Compatibility and authoring features may ch
 - Use a readable TweakScript patch sheet for inspecting and editing mod target data.
 - Keep local toggle and selected-choice state separate from clean exported mod definitions.
 - Package protected RFGB mods with device-bound, time-limited installation support.
-- Browse and inspect game forge data through the built-in explorer and texture viewer.
+- Browse and inspect game forge data through the built-in explorer, texture viewer, and 3D model editor.
+- Get integrated modding assistance with **EGO AI**.
+
+## Screenshots
+
+### Studio: Texture Editing
+![Texture Editor](https://i.imgur.com/XKHXx3I.png)
+
+### Studio: 3D Model Editing
+![Model Editor](https://i.imgur.com/Z53wS3D.png)
+
+### EGO AI
+![EGO AI Assistant](https://i.imgur.com/Cz9a2Tc.png)
 
 ## Project Status
 
@@ -44,13 +58,3 @@ Converters/  XAML value converters
 ViewModels/  UI view models
 Assets/      App images, fonts, documentation screenshots
 docs/        Internal implementation and file-format notes
-```
-
-## Disclaimer
-
-ReForger is an unofficial community tool. It is not affiliated with, endorsed by, or sponsored by
-Ubisoft. Assassin's Creed is a trademark of Ubisoft Entertainment.
-
-## License
-
-This project is proprietary. All rights are reserved by QuilLeeR. See [LICENSE](LICENSE).
